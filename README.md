@@ -37,5 +37,5 @@ Usar o dataset **steam_games.json** para:
 
 ## 📋 Regras da oficina
 - ❌ Não editar o JSON
-- ✅ Criar novos gráficos apenas no Python
-- ⚙️ Nada de frameworks extras — apenas **Streamlit**, **Pandas**, **Plotly**
+- ✅ Criar gráficos no Python
+- Frameworks Extras — Apenas **Streamlit**, **Pandas**, **Plotly**
